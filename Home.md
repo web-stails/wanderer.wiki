@@ -54,12 +54,12 @@ wanderer является системой контроля структуры �
 * если нужно исключить поле "id" из таблицы, то укажите id: false,
 * если нужно изменить параметры поля "id", то просто укажите его как и обычное поле
 
-`id: {
-   type: int,
-   default: 0,
-   primary_key: true,
-   auto_increment: true
-}`
+`id: {`
+   `type: int,`
+   `default: 0,`
+   `primary_key: true,`
+   `auto_increment: true`
+`}`
 
 
 Не забудьте указать что это первичный ключ primary_key: true
